@@ -149,7 +149,7 @@ function BookingForm({ event }: { event: any }) {
         </div>
       </div>
 
-      <Button id="confirm-booking" type="submit" loading={isPending} className="confirm-booking-btn w-full" size="lg" disabled={soldOut}>
+      <Button data-testid="confirm-booking-btn" id="confirm-booking" type="submit" loading={isPending} className="confirm-booking-btn w-full" size="lg" disabled={soldOut}>
         {soldOut ? 'Sold Out' : 'Confirm Booking'}
       </Button>
     </form>
